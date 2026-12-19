@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VSL plan low ticket</title>
+<meta name="claude:search" content="Página de vídeo de ventas (VSL) para un plan online de entreno y nutrición con seguimiento semanal. La persona ve el vídeo y pulsa un botón para empezar. Diseño de marca en negro, beis y naranja con titular grande en Anton.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe6d8,#121110);--ink:light-dark(#141312,#f3ece1);--soft:light-dark(#5b544b,#b9b0a3);--org:#ff6a1a;--frame:#141312}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,5vw,64px);padding-inline:max(5vw,16px)}
+main{max-width:880px;margin:0 auto;text-align:center}
+.top{background:var(--frame);color:#f3ece1;text-align:center;padding:12px 16px;font:500 14px/1.3 Inter,sans-serif}
+.top b{color:var(--org)}
+.eyebrow{display:inline-block;margin:0 0 18px;padding:6px 14px;border:1.5px solid var(--org);border-radius:99px;color:var(--org);font-weight:700;font-size:14px}
+h1{font:400 clamp(40px,8vw,76px)/1.02 Anton,Impact,sans-serif;margin:0 0 18px;text-transform:uppercase}
+.sub{font-size:clamp(17px,2.2vw,20px);color:var(--soft);max-width:640px;margin:0 auto 32px}
+.sub strong{color:var(--ink)}
+.video{position:relative;aspect-ratio:16/9;background:linear-gradient(160deg,#2a2622,#0d0c0b);border-radius:14px;overflow:hidden;box-shadow:0 24px 60px -20px rgba(0,0,0,.55);border:3px solid var(--frame)}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ph{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:14px;color:#f3ece1}
+.play{width:clamp(64px,11vw,96px);aspect-ratio:1;border-radius:50%;background:var(--org);display:grid;place-items:center;box-shadow:0 0 0 12px rgba(255,106,26,.18)}
+.play svg{width:38%;margin-left:8%}
+.ph span{font-size:14px;opacity:.75}
+.sound{display:inline-flex;gap:8px;align-items:center;margin:18px 0 0;font-size:15px;color:var(--soft)}
+.cta{margin-top:36px}
+.btn{display:inline-block;background:var(--org);color:#141312;text-decoration:none;font:400 clamp(20px,3vw,26px)/1.1 Anton,Impact,sans-serif;text-transform:uppercase;padding:20px 36px;border-radius:12px;min-height:44px;box-shadow:0 10px 0 -2px #c44a0b;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.note{margin:18px 0 0;font-size:15px;color:var(--soft)}
+.price{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:56px 0 0}
+.price div{flex:1 1 220px;max-width:280px;padding:22px 18px;border-top:4px solid var(--ink);text-align:left}
+.price b{display:block;font:400 26px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;margin-bottom:6px}
+.price b em{font-style:normal;color:var(--org)}
+.price p{margin:0;color:var(--soft);font-size:15px}
+footer{background:var(--frame);color:#b9b0a3;text-align:center;font-size:14px}
+footer strong{font:400 22px/1 Anton,Impact,sans-serif;color:#f3ece1;letter-spacing:.02em;display:block;margin-bottom:6px}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<section class="band">
+<main>
+  <p class="eyebrow">Solo para quien ha hablado con nuestro equipo</p>
+  <h1>No quería dejarte sin un plan</h1>
+  <p class="sub">Dale al play con sonido y ponlo a pantalla completa: te enseño por dentro cómo sería tu plan de entreno y nutrición, con seguimiento cada semana, por <strong>1,64&nbsp;€ al día</strong>.</p>
+
+  <div class="video" id="video">
+    <!-- Sustituir este bloque por el embed del vídeo (Vimeo, YouTube, Wistia…) -->
+    <div class="ph">
+      <div class="play"><svg viewBox="0 0 24 24" fill="#141312"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg></div>
+      <span>Aquí va el vídeo</span>
+    </div>
+  </div>
+  <p class="sound"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>Activa el sonido antes de empezar</p>
+
+  <div class="cta">
+    <a class="btn" id="cta" href="#">Quiero mi plan</a>
+    <p class="note">Plan de entreno y nutrición a tu medida · seguimiento semanal</p>
+  </div>
+
+  <div class="price">
+    <div><b>Entreno</b><p>Tu plan de entrenamiento, adaptado a tu punto de partida y a tu día a día.</p></div>
+    <div><b>Nutrición</b><p>Tu plan de alimentación, pensado para que puedas sostenerlo.</p></div>
+    <div><b>Seguimiento <em>semanal</em></b><p>Cada semana revisamos cómo vas y ajustamos lo que haga falta.</p></div>
+  </div>
+</main>
+</section>
+
+<footer class="band">
+  <strong>MARCOSDAZ FITNESS</strong>
+  Entrenamiento y nutrición online
+</footer>
+</body>
+</html>
